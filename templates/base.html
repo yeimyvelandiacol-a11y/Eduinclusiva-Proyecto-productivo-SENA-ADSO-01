@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Eduinclusiva: educación inclusiva para todos">
+    <title>{% block title %}Eduinclusiva{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="site-header">
+        <nav class="nav-container" aria-label="Navegación principal">
+            <a class="brand" href="/" aria-label="Eduinclusiva, ir al inicio">
+                <span class="brand-mark" aria-hidden="true">E</span>
+                <span>Eduinclusiva</span>
+            </a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-principal">
+                Menú
+            </button>
+            <ul id="menu-principal" class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#proyecto">El proyecto</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a class="nav-cta" href="#contacto">Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <p>Eduinclusiva &copy; 2026. Construyendo oportunidades para todos.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</body>
+</html>

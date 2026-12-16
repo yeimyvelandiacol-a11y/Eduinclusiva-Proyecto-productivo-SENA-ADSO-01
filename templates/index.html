@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block title %}Eduinclusiva | Educación para todos{% endblock %}
+
+{% block content %}
+<section id="inicio" class="hero">
+    <div class="hero-content">
+        <p class="eyebrow">Educación inclusiva</p>
+        <h1>Todos aprendemos, todos pertenecemos</h1>
+        <p class="hero-text">
+            Una propuesta diseñada para promover el aprendizaje accesible,
+            las oportunidades y la participación de toda la comunidad educativa.
+        </p>
+        <div class="hero-actions">
+            <a class="button button-primary" href="#proyecto">Conocer el proyecto</a>
+            <a class="button button-secondary" href="#contacto">Contáctanos</a>
+        </div>
+    </div>
+</section>
+
+<section id="proyecto" class="section">
+    <div class="section-heading">
+        <p class="eyebrow">Nuestro propósito</p>
+        <h2>Educación con igualdad de oportunidades</h2>
+    </div>
+    <div class="feature-grid">
+        <article class="feature-card">
+            <h3>Accesibilidad</h3>
+            <p>Recursos y experiencias pensadas para diferentes formas de aprender.</p>
+        </article>
+        <article class="feature-card">
+            <h3>Diversidad</h3>
+            <p>Reconocemos las capacidades, intereses y ritmos de cada persona.</p>
+        </article>
+        <article class="feature-card">
+            <h3>Participación</h3>
+            <p>Espacios donde cada estudiante pueda expresarse y sentirse parte.</p>
+        </article>
+    </div>
+</section>
+
+<section id="servicios" class="section section-alt">
+    <div class="section-heading">
+        <p class="eyebrow">¿Qué ofrecemos?</p>
+        <h2>Soluciones para una comunidad educativa inclusiva</h2>
+    </div>
+    <div class="feature-grid">
+        <article class="feature-card">
+            <h3>Orientación pedagógica</h3>
+            <p>Apoyo para adaptar prácticas educativas y recursos de aprendizaje.</p>
+        </article>
+        <article class="feature-card">
+            <h3>Recursos digitales</h3>
+            <p>Herramientas sencillas para facilitar el acceso a la información.</p>
+        </article>
+        <article class="feature-card">
+            <h3>Trabajo colaborativo</h3>
+            <p>Actividades que fortalecen el trabajo en equipo y la convivencia.</p>
+        </article>
+    </div>
+</section>
+
+<section id="contacto" class="section contact-section">
+    <div class="section-heading">
+        <p class="eyebrow">Contáctanos</p>
+        <h2>Construyamos juntos una educación inclusiva</h2>
+    </div>
+    <form class="contact-form" action="#" method="post">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" required>
+
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+        <button class="button button-primary" type="submit">Enviar mensaje</button>
+    </form>
+</section>
+{% endblock %}
